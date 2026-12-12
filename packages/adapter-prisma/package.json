@@ -58,7 +58,7 @@
   "devDependencies": {
     "@prisma/client": "^6.0.0",
     "@prisma/extension-accelerate": "1.1.0",
-    "mongodb": "^6.9.0",
+    "mongodb": "^7.9.0",
     "prisma": "^6.0.0"
   }
 }
